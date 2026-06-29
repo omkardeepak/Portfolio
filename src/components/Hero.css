@@ -1,0 +1,113 @@
+.hero {
+  padding: 4rem 0 3rem;
+  text-align: center;
+}
+
+.hero-avatar {
+  margin-bottom: 1.5rem;
+}
+
+.hero-avatar img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.go-icon {
+  font-size: 2rem;
+  margin-top: 4px;
+}
+
+.hero-content {
+  text-align: left;
+  max-width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.highlight-underline {
+  position: relative;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.highlight-underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--primary-color);
+  border-radius: 2px;
+  z-index: -1;
+  opacity: 0.8;
+}
+
+.hero-bullets {
+  text-align: left;
+  padding-left: 1rem;
+  color: var(--text-muted);
+}
+
+.hero-bullets li {
+  position: relative;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.hero-bullets li::before {
+  content: "•";
+  color: var(--primary-color);
+  font-weight: bold;
+  position: absolute;
+  left: -1rem;
+}
+
+.hero-bullets strong {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.fade-text {
+  display: inline-block;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+  font-style: italic;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-5px);
+}

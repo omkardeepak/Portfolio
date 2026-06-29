@@ -1,0 +1,47 @@
+.connect {
+  padding: 4rem 0 6rem;
+  border-top: 1px solid var(--badge-border);
+}
+
+.connect-text {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.email-link {
+  color: var(--primary-color);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.email-link:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--badge-bg);
+  border: 1px solid var(--badge-border);
+  border-radius: 8px; /* Slightly rounded square */
+  color: var(--text-color);
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: var(--badge-border);
+  transform: translateY(-2px);
+}

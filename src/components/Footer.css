@@ -1,0 +1,15 @@
+.footer {
+  padding: 2rem 0;
+  text-align: left; /* Wait, is it left or right? In screenshot, it's aligned with the container's left edge */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
